@@ -1,44 +1,30 @@
-# 🌱 Organic Store
+# 🍔 Cửa Hàng Đồ Thực Phẩm
 
-Ứng dụng web bán hàng trực tuyến chuyên về thực phẩm hữu cơ, giúp người dùng dễ dàng tìm kiếm, lựa chọn và đặt mua sản phẩm.
+Ứng dụng quản lý cửa hàng đồ ăn được phát triển bằng **C#/.NET** trên Visual Studio.  
+Mục tiêu của dự án là hỗ trợ cửa hàng trong việc quản lý sản phẩm, khách hàng, đơn hàng và hóa đơn, giúp quy trình bán hàng nhanh chóng và chính xác hơn.  
 
 ---
 
 ## 🚀 Chức năng chính
-
-- 👤 Đăng ký / Đăng nhập tài khoản  
-- 🛒 Xem sản phẩm, tìm kiếm & lọc theo danh mục  
-- 📦 Quản lý giỏ hàng & đặt hàng trực tuyến  
-- 🔑 Quản lý người dùng (Admin)  
-- 📊 Quản lý sản phẩm, đơn hàng và doanh thu (Admin)  
+- 👨‍🍳 **Quản lý sản phẩm:** thêm, sửa, xóa, tìm kiếm món ăn.  
+- 🛒 **Quản lý đơn hàng:** nhập thông tin khách hàng, chọn món, tính tổng tiền.  
+- 🧾 **Hóa đơn:** tạo và in hóa đơn bán hàng.  
+- 📊 **Thống kê:** theo dõi số lượng bán ra, doanh thu theo ngày/tháng.  
+- 🔍 **Tìm kiếm nhanh:** sản phẩm theo tên hoặc mã.  
 
 ---
 
 ## 🛠️ Công nghệ sử dụng
-
-- **Frontend**: HTML, CSS, JavaScript, Bootstrap  
-- **Backend**: WordPress (PHP, MySQL)  
-- **Cơ sở dữ liệu**: MySQL  
-- **Quản lý mã nguồn**: GitHub  
-
----
-
-## 📸 Demo
-
-🔗 [Xem website tại đây](https://github.com/td037/organicstore)  
+- **Ngôn ngữ:** C# (.NET Framework)  
+- **IDE:** Visual Studio 2022  
+- **Cơ sở dữ liệu:** SQL Server (nếu có)  
+- **Giao diện:** Windows Forms (WinForms) / WPF  
 
 ---
 
-## 👨‍💻 Vai trò cá nhân
-
-- Thiết kế và triển khai giao diện người dùng.  
-- Tích hợp và tùy chỉnh plugin WordPress để hỗ trợ giỏ hàng và thanh toán.  
-- Quản lý và tối ưu cơ sở dữ liệu sản phẩm.  
-
----
-
-## 📌 Hướng dẫn cài đặt
-
-1. Clone project:
+## 📦 Cài đặt & Chạy dự án
+1. Clone repository về máy:  
    ```bash
-   git clone https://github.com/td037/organicstore.git
+   git clone https://github.com/ten-ban/CuaHangDoAn.git
+##👤 Tác giả
+📧 Email: ngodanhduy29112003.com

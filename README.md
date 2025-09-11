@@ -25,6 +25,6 @@ Mục tiêu của dự án là hỗ trợ cửa hàng trong việc quản lý s�
 ## 📦 Cài đặt & Chạy dự án
 1. Clone repository về máy:  
    ```bash
-   git clone https://github.com/ten-ban/CuaHangDoAn.git
+   git clone https://github.com/DangDuy232/CuaHangDoAn.git
 ##👤 Tác giả
 📧 Email: ngodanhduy29112003.com
